@@ -1,0 +1,229 @@
+{
+  "sources": [
+    {
+      "id": "bbc-world",
+      "name": "BBC World News",
+      "rss_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "category": "world",
+      "language": "en",
+      "country": "UK",
+      "update_frequency": 600
+    },
+    {
+      "id": "bbc-top-stories",
+      "name": "BBC Top Stories",
+      "rss_url": "http://feeds.bbci.co.uk/news/rss.xml",
+      "category": "breaking",
+      "language": "en",
+      "country": "UK",
+      "update_frequency": 300
+    },
+    {
+      "id": "reuters-world",
+      "name": "Reuters World News",
+      "rss_url": "http://feeds.reuters.com/reuters/topNews",
+      "category": "world",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 600
+    },
+    {
+      "id": "ap-news",
+      "name": "AP News",
+      "rss_url": "https://apnews.com/apf-topnews",
+      "category": "world",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 600
+    },
+    {
+      "id": "npr-news",
+      "name": "NPR News",
+      "rss_url": "https://feeds.npr.org/1001/rss.xml",
+      "category": "world",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 900
+    },
+    {
+      "id": "guardian-world",
+      "name": "The Guardian World",
+      "rss_url": "https://www.theguardian.com/world/rss",
+      "category": "world",
+      "language": "en",
+      "country": "UK",
+      "update_frequency": 600
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "rss_url": "http://feeds.feedburner.com/TechCrunch/",
+      "category": "technology",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 900
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "rss_url": "http://feeds.arstechnica.com/arstechnica/index",
+      "category": "technology",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 1800
+    },
+    {
+      "id": "wired",
+      "name": "Wired",
+      "rss_url": "https://www.wired.com/feed/rss",
+      "category": "technology",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 1800
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "rss_url": "https://www.theverge.com/rss/index.xml",
+      "category": "technology",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 900
+    },
+    {
+      "id": "wsj-world-news",
+      "name": "Wall Street Journal World News",
+      "rss_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+      "category": "business",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 900
+    },
+    {
+      "id": "ft-home",
+      "name": "Financial Times",
+      "rss_url": "https://www.ft.com/rss/home",
+      "category": "business",
+      "language": "en",
+      "country": "UK",
+      "update_frequency": 900
+    },
+    {
+      "id": "bloomberg-markets",
+      "name": "Bloomberg Markets",
+      "rss_url": "https://feeds.bloomberg.com/markets/news.rss",
+      "category": "business",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 900
+    },
+    {
+      "id": "science-daily",
+      "name": "Science Daily",
+      "rss_url": "https://www.sciencedaily.com/rss/all.xml",
+      "category": "science",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 1800
+    },
+    {
+      "id": "new-scientist",
+      "name": "New Scientist",
+      "rss_url": "https://www.newscientist.com/feed/home/",
+      "category": "science",
+      "language": "en",
+      "country": "UK",
+      "update_frequency": 1800
+    },
+    {
+      "id": "cnn-top-stories",
+      "name": "CNN Top Stories",
+      "rss_url": "http://rss.cnn.com/rss/edition.rss",
+      "category": "world",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 600
+    },
+    {
+      "id": "cnn-world",
+      "name": "CNN World",
+      "rss_url": "http://rss.cnn.com/rss/edition_world.rss",
+      "category": "world",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 600
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "rss_url": "https://hnrss.org/frontpage",
+      "category": "technology",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 1800
+    },
+    {
+      "id": "engadget",
+      "name": "Engadget",
+      "rss_url": "https://www.engadget.com/rss.xml",
+      "category": "technology",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 1800
+    },
+    {
+      "id": "nature-news",
+      "name": "Nature News",
+      "rss_url": "https://www.nature.com/nature.rss",
+      "category": "science",
+      "language": "en",
+      "country": "UK",
+      "update_frequency": 3600
+    },
+    {
+      "id": "reuters-business",
+      "name": "Reuters Business",
+      "rss_url": "http://feeds.reuters.com/reuters/businessNews",
+      "category": "business",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 900
+    },
+    {
+      "id": "reuters-tech",
+      "name": "Reuters Technology",
+      "rss_url": "http://feeds.reuters.com/reuters/technologyNews",
+      "category": "technology",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 1800
+    },
+    {
+      "id": "nytimes-world",
+      "name": "New York Times World",
+      "rss_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "category": "world",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 600
+    },
+    {
+      "id": "nytimes-technology",
+      "name": "New York Times Technology",
+      "rss_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+      "category": "technology",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 1800
+    },
+    {
+      "id": "politico",
+      "name": "Politico",
+      "rss_url": "https://www.politico.com/rss/politicopicks.xml",
+      "category": "politics",
+      "language": "en",
+      "country": "US",
+      "update_frequency": 900
+    }
+  ]
+}

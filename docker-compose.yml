@@ -1,0 +1,95 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql://rss_user:rss_password@db:5432/rss_news
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/1
+      - CELERY_RESULT_BACKEND=redis://redis:6379/2
+      - SECRET_KEY=your-secret-key-change-in-production
+      - DEBUG=False
+    depends_on:
+      - db
+      - redis
+    volumes:
+      - .:/app
+    networks:
+      - rss_network
+
+  worker:
+    build: .
+    command: celery -A app.tasks.celery_app worker -l info
+    environment:
+      - DATABASE_URL=postgresql://rss_user:rss_password@db:5432/rss_news
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/1
+      - CELERY_RESULT_BACKEND=redis://redis:6379/2
+    depends_on:
+      - db
+      - redis
+    volumes:
+      - .:/app
+    networks:
+      - rss_network
+
+  beat:
+    build: .
+    command: celery -A app.tasks.celery_app beat -l info
+    environment:
+      - DATABASE_URL=postgresql://rss_user:rss_password@db:5432/rss_news
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/1
+      - CELERY_RESULT_BACKEND=redis://redis:6379/2
+    depends_on:
+      - db
+      - redis
+    volumes:
+      - .:/app
+    networks:
+      - rss_network
+
+  db:
+    image: postgres:15
+    environment:
+      - POSTGRES_DB=rss_news
+      - POSTGRES_USER=rss_user
+      - POSTGRES_PASSWORD=rss_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - rss_network
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - rss_network
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+    depends_on:
+      - api
+    networks:
+      - rss_network
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  rss_network:
+    driver: bridge
